@@ -1,2 +1,2 @@
 # Advent-Of-Code-Starters-Template
-My coding for fun workspace
+Advent of code template for anyone to use (further instructions to come)
